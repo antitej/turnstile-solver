@@ -2,10 +2,11 @@ Request-based Cloudflare Turnstile and managed challenge solver. Runs over HTTP 
 
 No source code is published in this repository.
 
-# Showcase
-![demo](assets/demo.gif)
+# Showcase`
 
-Video showcase: [[showcase.mp4](assets/showcase.mp4)](https://github.com/antitej/turnstile-solver/blob/e3fe451c46ee7efadeb4f4083989e26ffc871ec2/assets/showcase.mp4)
+https://github.com/user-attachments/assets/a1b3ff6d-94f4-4442-9ad8-b7fb0fb03e1a
+
+
 
 ![cli](assets/cli.png)
 
