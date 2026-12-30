@@ -18,3 +18,6 @@ For educational and research purposes only. The owner is not responsible for any
 # Contact
 - Discord: [tejv](https://discord.com/users/881562826647408660)
 - Server: [dsc.gg/tejv](https://dsc.gg/tejv)
+
+
+- Now its way faster takes like around **3-6s** for turnslite & **6-8s** for full page challange.
